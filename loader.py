@@ -23,7 +23,7 @@ class DocumentLoader:
         self, 
         docs_folder: str = "docs",
         video_frame_interval: int = 5,
-        video_max_frames: int = 50,
+        video_max_frames: int = 20,
         whisper_model: str = "base"
     ):
         """
